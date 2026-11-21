@@ -13,14 +13,16 @@ Links to my [Google Scholar profile](https://scholar.google.com/citations?user=H
 
 #### Submitted:
 
-**47.** Qianjiang Xing, **Shane Elipot**, William E. Johns, Bablu Sinha, Jules Kajtar, Adam T. Blaker, Tillys Petit, Ben I. Moat, David A. Smeed, (2026), *Density and sea level changes weaken the Atlantic Meridional Overturning Circulation through ocean bottom pressure*, submitted to Nature Communications, [preprint arXiv:2605.29142](https://doi.org/10.48550/arXiv.2605.29142).
+**48.** Petit, T. and **Elipot, S.** and Smeed, D. A. and Johns, W. E. and Smith, R. H. and Volkov, D. L. and King, B. A. and McDonagh, E. L. and Rayner, D. and Collins, J. and Ward, A. and Moat, B. I., *Twenty Years of data from the RAPID-MOCHA-WBTS array: Long-Term Changes in the Atlantic Meridional Overturning Circulation, Heat and Freshwater Transports*, Earth System Science Data Discussions, 2026, 1--25, [10.5194/essd-2026-922](https://essd.copernicus.org/preprints/essd-2026-922/).
 
-**46.** Ayantika Bhattacharjee, Spencer Jones, Dhruv Balwada, **Shane Elipot**, and Manuel Gutierrez-Villanueva (2026), *Estimating the Kinetic Energy Spectrum from the Second-Order Velocity Structure Function using a Regularized Fitting Approach*, in revision for AMS J. Tech., [arXiv preprint 
-https://doi.org/10.48550/arXiv.2604.27200](https://arxiv.org/abs/2604.27200). 
+**47.** Qianjiang Xing, **Shane Elipot**, William E. Johns, Bablu Sinha, Jules Kajtar, Adam T. Blaker, Tillys Petit, Ben I. Moat, David A. Smeed, (2026), *Density and sea level changes weaken the Atlantic Meridional Overturning Circulation through ocean bottom pressure*, in revision for Nature Communications, [preprint arXiv:2605.29142](https://doi.org/10.48550/arXiv.2605.29142).
 
-**45.** Ivenis Pita, William E. Johns, **Shane Elipot**, David A. Smeed, Ben Moat and Denis L. Volkov, (2026), *Upper ocean warming in the western subtropical Atlantic drives AMOC weakening at 26.5 N*, in revision for *Nature Communications Earth & Environment*, [preprint](https://www.researchsquare.com/article/rs-8897292/v1).
+**46.** Ivenis Pita, William E. Johns, **Shane Elipot**, David A. Smeed, Ben Moat and Denis L. Volkov, (2026), *Upper ocean warming in the western subtropical Atlantic drives AMOC weakening at 26.5 N*, revised for *Nature Communications Earth & Environment*, [preprint](https://www.researchsquare.com/article/rs-8897292/v1).
 
 #### Published:
+
+**45.** Ayantika Bhattacharjee, Spencer Jones, Dhruv Balwada, **Shane Elipot**, and Manuel Gutierrez-Villanueva (2026), *Estimating the Kinetic Energy Spectrum from the Second-Order Velocity Structure Function using a Regularized Fitting Approach*, Journal of Atmospheric and Oceanic Technology, 43(11), [10.1175/JTECH-D-26-0051.1](https://journals.ametsoc.org/view/journals/atot/43/11/JTECH-D-26-0051.1.xml), [arXiv preprint 
+https://doi.org/10.48550/arXiv.2604.27200](https://arxiv.org/abs/2604.27200). 
 
 **44.** D. L. Volkov, S. Dong, T. Petit, J. K. Willis, W. Hobbs, Y. Fu, R. C. Perez, B. Moat, D. Smeed, **S. Elipot**, and M. S. Lozier, 2026: Global ocean Atlantic meridional overturning circulation and heat transport [in “State of the Climate in 2025”]. Bull. Amer. Meteor. Soc., 107 (8), S204–S207, [https://doi.org/10.1175/BAMS-D-26-0100.1](https://doi.org/10.1175/BAMS-D-26-0100.1).
 
